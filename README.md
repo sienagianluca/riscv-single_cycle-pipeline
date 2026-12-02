@@ -38,3 +38,5 @@ To open one design in the Vivado GUI, run the same command with `-tclargs single
 The portfolio versions expose the address and data of each architectural store so the testbenches can check the same event on both cores. The pipeline also exposes `x31` for its immediate-instruction check.
 
 The pipeline forwards the writeback value to decode when both stages access the same register in one cycle. A separate directed simulation used a short ROM that wrote 7 to `x1`, ran two independent instructions, then stored `x1`. The correction made the store write 7. The Fibonacci program and its cycle counts stayed the same.
+
+Academic project developed by **Gianluca Siena**.
