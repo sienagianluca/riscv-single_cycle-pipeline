@@ -1,0 +1,9 @@
+/build/
+/.Xil/
+/xsim.dir/
+*.jou
+*.log
+*.pb
+*.str
+*.wdb
+*.wcfg
