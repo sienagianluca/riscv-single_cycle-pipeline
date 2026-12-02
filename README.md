@@ -39,4 +39,4 @@ The portfolio versions expose the address and data of each architectural store s
 
 The pipeline forwards the writeback value to decode when both stages access the same register in one cycle. A separate directed simulation used a short ROM that wrote 7 to `x1`, ran two independent instructions, then stored `x1`. The correction made the store write 7. The Fibonacci program and its cycle counts stayed the same.
 
-Academic project developed by **Gianluca Siena**.
+Academic project developed by **Gianluca Siena** and supervised by **Marcello Barbirotta**.
